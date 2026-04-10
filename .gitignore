@@ -1,0 +1,13 @@
+zig-cache/
+.zig-cache/
+zig-out/
+node_modules/
+*.gb
+*.sav
+*.gb.tags
+*.o
+*.map
+.DS_Store
+bin
+gbtools/.svelte-kit/
+gbtools/build/

@@ -1,0 +1,1 @@
+rgbasm -L -o unbricked.o unbricked.asm; rgblink -o unbricked.gb unbricked.o; rgbfix -v -p 0xFF unbricked.gb
